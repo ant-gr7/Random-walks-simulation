@@ -30,4 +30,8 @@ Each step is randomly generated, creating different possible trajectories. By ru
 * Stochastic processes
 * Data visualization
 
+## Example Output
+
+<img width="880" height="387" alt="Screenshot 2026-07-30 at 15 20 59" src="https://github.com/user-attachments/assets/37aff1d6-7c49-4ba7-9e71-60bba7060fae" />
+<img width="878" height="378" alt="Screenshot 2026-07-30 at 15 21 25" src="https://github.com/user-attachments/assets/beb5d7fc-198c-4957-8b55-0cb5662d2b13" />
 
